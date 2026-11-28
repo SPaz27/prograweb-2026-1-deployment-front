@@ -1,4 +1,4 @@
-const BASE_URL = 'https://prograweb-2026-1-deployment-back.vercel.app';
+const BASE_URL = 'https://prograweb-2026-1-deployment-back-lime.vercel.app/';
 
 const request = async (method, path, body) => {
     const headers = { 'Content-Type': 'application/json' };
